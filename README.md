@@ -1,0 +1,3 @@
+# dsh-companion-kit
+
+Initializing repository...
