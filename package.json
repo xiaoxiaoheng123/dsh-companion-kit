@@ -1,0 +1,65 @@
+{
+  "name": "dsh-companion-kit",
+  "version": "0.1.0",
+  "description": "Open-source screen-companion voice kit for DeepSeek Harness: adds natural Edge TTS voice and game-mode defaults to dsh-see-now.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "adapter",
+    "vendor",
+    "bin",
+    "scripts",
+    "locale",
+    "docs",
+    "examples",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check.mjs"
+  },
+  "bin": {
+    "companion-kit": "./bin/companion-kit.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "companion",
+    "screen-capture",
+    "tts",
+    "edge-tts",
+    "dsh-see-now",
+    "accessibility"
+  ],
+  "author": "dsh-companion-kit contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaoxiaoheng123/dsh-companion-kit.git"
+  },
+  "homepage": "https://github.com/xiaoxiaoheng123/dsh-companion-kit#readme",
+  "bugs": {
+    "url": "https://github.com/xiaoxiaoheng123/dsh-companion-kit/issues"
+  }
+}

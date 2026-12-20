@@ -1,0 +1,7 @@
+- insert:
+    - id: companion-kit
+      name: dsh-companion-kit
+      config:
+        voice: auto
+        takeover: true
+        applySeeNowDefaults: true

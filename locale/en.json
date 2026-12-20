@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Companion voice kit",
+    "description": "Gives dsh-see-now's floating screen companion a natural voice via Microsoft Edge TTS (no API key) and fills in budget-friendly defaults. It takes over voice.json while enabled and restores it when disabled."
+  }
+}

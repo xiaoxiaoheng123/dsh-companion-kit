@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "桌宠陪看语音包",
+    "description": "给 dsh-see-now 的陪看/陪玩悬浮窗接上自然语音（微软 Edge TTS，免 API Key），并补上省流量的默认节奏。启用时自动接管 voice.json，停用后还原。"
+  }
+}
